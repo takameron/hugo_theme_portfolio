@@ -1,1 +1,4 @@
 # Theme config.
+
+[module.hugoVersion]
+  min = "0.169.0"

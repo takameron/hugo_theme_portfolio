@@ -8,7 +8,6 @@ description = "Portfolio"
 homepage = "https://github.com/takameron/hugo_theme_portfolio"
 tags = ["portfolio"]
 features = []
-min_version = "0.113.0"
 
 [author]
   name = "takameron"
