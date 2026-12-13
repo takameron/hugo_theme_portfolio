@@ -4,7 +4,7 @@
 
     <div class="columns is-multiline ml-4">
       <ul>
-      {{ range $.Site.Data.contact }}
+      {{ range hugo.Data.contact }}
       {{ range . }}
       <li class="is-size-4">
         <i class="{{ .icon_pack }} {{ .icon }}" aria-hidden="true"></i>

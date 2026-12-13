@@ -3,7 +3,7 @@
     <p class="title">Skills</p>
 
     <div class="columns is-multiline">
-      {{ range $.Site.Data.skills }}
+      {{ range hugo.Data.skills }}
       {{ range . }}
       <div class="column is-4 p-5 has-text-centered">
         <span class="icon">

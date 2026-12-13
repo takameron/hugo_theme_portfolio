@@ -3,7 +3,7 @@
     <p class="title">Accomplishments</p>
 
     <div class="columns is-multiline">
-      {{ range $.Site.Data.accomplishments }}
+      {{ range hugo.Data.accomplishments }}
       {{ range . }}
       {{- partial "parts/card.html" . -}}
       {{ end }}

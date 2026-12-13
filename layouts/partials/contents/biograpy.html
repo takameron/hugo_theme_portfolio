@@ -3,7 +3,7 @@
 
     <div class="columns is-multiline">
       <div class="column is-4 has-text-centered">
-        {{ with .Site.Data.biograpy }}
+        {{ with hugo.Data.biograpy }}
         {{ if isset . "avatar" }}
         <figure class="image is-128x128 m-auto">
           <img src="{{ .avatar | absURL }}" alt="avatar">
@@ -16,7 +16,7 @@
         {{ end }}
         {{ end }}
 
-        {{ range .Site.Data.biograpy.social }}
+        {{ range hugo.Data.biograpy.social }}
         <span class="icon-text">
           <span class="icon p-5">
             <a href="{{ .link }}" aria-hidden="true" target="_blank" rel="noopener noreferrer">
@@ -28,7 +28,7 @@
       </div>
 
       <div class="column is-8 content">
-        {{ with .Site.Data.biograpy }}
+        {{ with hugo.Data.biograpy }}
         <section class="block">
           {{ .bio | safeHTML }}
         </section>
