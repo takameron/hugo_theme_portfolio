@@ -54,7 +54,7 @@
       <header class="title is-4">See Also</header>
       <ul>
         {{- range $related -}}
-        <li><a href="{{ .Permalink }}">{{ .Title }}</a> - {{ .Params.summary }}</li>
+        <li><a href="{{ .Permalink }}">{{ .Title }}</a> - {{ .RawSummary }}</li>
         {{- end -}}
       </ul>
     </aside>

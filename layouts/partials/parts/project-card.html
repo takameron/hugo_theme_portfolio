@@ -21,7 +21,7 @@
         <p class="title is-4">{{ .Title }}</p>
         <p class="subtitle">{{ partial "parts/time.html" . }}</p>
         <div class="content">
-          {{ .Params.summary }}
+          {{ .RawSummary }}
         </div>
       </div>
     </div>
